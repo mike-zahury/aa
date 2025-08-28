@@ -1,0 +1,3 @@
+- drobne opravy věcí co se po..
+- u aktivních rezervací možnost "příplatku"
+- u statistik "příplatky" doplněny do výdělku
